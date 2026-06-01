@@ -1,0 +1,19 @@
+ #Core libraries
+ langchain
+ llama-index
+ haystack
+
+ #For a backend server (optional but recommended)
+ fastapi
+ uvicorn
+
+ #Additional tools
+ requests
+ python-dotenv 
+
+ #Optional AI agent frameworks
+ # (TO install later if planned to use them , some may not be on PyPI or may require extra steps  )
+ autogpt
+ babyagi
+
+ 
